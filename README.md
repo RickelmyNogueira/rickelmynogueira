@@ -18,7 +18,6 @@ Desenvolvedor Java em transição de carreira. Concluí meus estudos em Java com
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rickelmynogueira&layout=compact&bg_color=FFFFFF&title_color=4285F4&text_color=202124&border_color=DADCE0&border_radius=8" />
 </p>
 
-### 🐍 Contribuições
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rickelmynogueira/rickelmynogueira/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rickelmynogueira/rickelmynogueira/output/github-snake.svg" />
